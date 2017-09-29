@@ -1,6 +1,9 @@
+# Welcome to the Jenkins Editor Wiki!
+
 ![Jenkins Editor Logo](https://github.com/de-jcup/eclipse-jenkins-editor/raw/master/jenkins-editor-plugin/html/images/jenkins-editor-logo.png)
 
-# Welcome to the Jenkins Editor Wiki!
+Is a eclipse plugin to edit jenkins files named as `Jenkinsfile` . See https://jenkins.io/doc/book/pipeline/jenkinsfile/ for more information about syntax etc.
+
 ## Installation by eclipse marketplace
 The editor is currently in a BETA phase and will become available at
 https://marketplace.eclipse.org/content/jenkins-editor
