@@ -5,7 +5,7 @@
 Is a eclipse plugin to edit jenkins files named as `Jenkinsfile` . See https://jenkins.io/doc/book/pipeline/jenkinsfile/ for more information about syntax etc.
 
 ## Installation by eclipse marketplace
-The editor is currently in a BETA phase and will become available at
+The editor is currently in a BETA phase and is available at
 https://marketplace.eclipse.org/content/jenkins-editor
 
 ## Features
