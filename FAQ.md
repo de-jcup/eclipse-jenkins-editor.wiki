@@ -1,0 +1,2 @@
+# Why is a egradle main plugin installed /necessary ?
+EGradle was refactored with 2.2.0 to provide Jenkins Editor with groovy capabilities EGradle already had. So the editor plugin itself is pretty small and uses many features from egradle main plugin.
