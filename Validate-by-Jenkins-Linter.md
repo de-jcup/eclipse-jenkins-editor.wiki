@@ -2,3 +2,6 @@ After you have [Setup your Jenkins-CLI preferences](https://github.com/de-jcup/e
 
 ![Validate by Jenkins Linter from editor context menu](https://github.com/de-jcup/eclipse-jenkins-editor/raw/master/jenkins-editor-other/images/screenshot-jenkins-linter-context-menu.png)
 
+If you want to get rid of your validation errors you can either
+- fix your Jenkinsfile and call the linter again...
+- or you select the validation errors inside the `problem view` and press `DEL`
