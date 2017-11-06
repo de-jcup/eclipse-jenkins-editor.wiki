@@ -14,6 +14,7 @@ https://marketplace.eclipse.org/content/jenkins-editor
 - Simple groovy script validation support
 - Bracket switching (CTRL + p)
 - Block commenting (CTRL + 7)
+- [Validate by Jenkins Linter](https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Validate-by-Jenkins-Linter)
 
 ## Screen shots
 ### White Theme screen shots
