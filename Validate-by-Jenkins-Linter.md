@@ -1,0 +1,1 @@
+Validation can be triggered inside context menu of editor
