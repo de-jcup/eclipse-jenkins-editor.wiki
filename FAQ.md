@@ -1,2 +1,2 @@
-# Why is a egradle main plugin installed /necessary ?
+# Why is a there a dependency to egradle main plugin ?
 [EGradle](https://github.com/de-jcup/egradle) was refactored with [2.2.0](https://github.com/de-jcup/egradle/releases/tag/v2.2.0) to provide Jenkins Editor with groovy capabilities EGradle already had. So the editor plugin itself is pretty small and uses many features from egradle main plugin.
