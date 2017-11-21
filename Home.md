@@ -7,8 +7,10 @@ It is a eclipse plugin to edit jenkins files named as `Jenkinsfile` to handle je
 (_See https://jenkins.io/doc/book/pipeline/jenkinsfile/ for more information about pipeline syntax etc._)
 
 ## Installation by eclipse marketplace
-The editor is currently in a BETA phase and is available at
+The editor is available at
 https://marketplace.eclipse.org/content/jenkins-editor
+
+[![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=3536358 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client")
 
 ## Features
 - Syntax highlighting (customizable) + default colors for dark theme
