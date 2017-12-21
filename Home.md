@@ -4,7 +4,7 @@
 
 ## In a nutshell
 It is a eclipse plugin to edit jenkins files named as `Jenkinsfile` to handle jenkins pipeline builds.  
-(_See https://jenkins.io/doc/book/pipeline/jenkinsfile/ for more information about pipeline syntax etc._)
+(_See https://jenkins.io/doc/book/pipeline/ for more information about pipeline syntax etc._)
 
 ## Installation by eclipse marketplace
 The editor is available at
