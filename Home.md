@@ -14,7 +14,7 @@ https://marketplace.eclipse.org/content/jenkins-editor
 
 ## Features
 - Syntax highlighting (customizable) + default colors for dark theme
-- Outline + Quick outline (CTRL + o)
+- [Outline + Quick outline](https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Outlin) (CTRL + o)
 - Simple groovy syntax validation (local)
 - [Validate by Jenkins Linter](https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Validate-by-Jenkins-Linter) (remote)
 - Bracket switching (CTRL + p)
