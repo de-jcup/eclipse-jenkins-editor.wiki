@@ -5,3 +5,5 @@ After you have [Setup your Jenkins-CLI preferences](https://github.com/de-jcup/e
 If you want to get rid of your validation errors you can either
 - fix your Jenkinsfile and call the linter again...
 - or you select the validation errors inside the `problem view` and press `DEL`
+
+There is also a [YouTube Video](https://youtu.be/ZvisP6xeYrI) available showing the setup and usage of jenkins validation
