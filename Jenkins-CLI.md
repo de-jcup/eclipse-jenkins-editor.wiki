@@ -14,8 +14,8 @@ _As an example: `http://localhost:8080/user/albert/configure`_
 #### Test connection
 There exists a _Test connection_ button where you can check server connection works. When pressed a valid linter evaluation is triggered. If not possible an error will be shown, otherwise an information about success.
 
-#### Self signed certificates
-When your Jenkins got only a self signed certificate you will have problems with connection because your java
-does not trust the certificate.
+#### Self signed certificates / Problems with HTTPS
+When you use `HTTPS `and your Jenkins got only a self signed certificate you will have problems with connection because your `JRE `does not trust the certificate.
 
-If this happens you can (from Version 1.1.0) now disable certifcate check inside preferences too.
+If this happens you can (from Version 1.1.0) now **disable certifcate check** inside preferences too.
+**But be careful with this option** - use it only when you have no other way to trust your own servers!
