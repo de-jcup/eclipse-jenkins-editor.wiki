@@ -10,3 +10,12 @@ To setup credentials for Jenkins CLI open the preference page and press the "Cre
 To get your api token for your user open the URL:` JENKINS_URL/user/$userName/configure`
 
 _As an example: `http://localhost:8080/user/albert/configure`_
+
+#### Test connection
+There exists a _Test connection_ button where you can check server connection works. When pressed a valid linter evaluation is triggered. If not possible an error will be shown, otherwise an information about success.
+
+#### Self signed certificates
+When your Jenkins got only a self signed certificate you will have problems with connection because your java
+does not trust the certificate.
+
+If this happens you can (from Version 1.1.0) now disable certifcate check inside preferences too.
