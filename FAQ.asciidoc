@@ -1,5 +1,11 @@
+:toc: macro
+:toc-title:
+:toclevels: 9
+
+toc::[]
+
 # Why is a there a dependency to egradle ?
-[EGradle](https://github.com/de-jcup/egradle) was refactored with [2.2.0](https://github.com/de-jcup/egradle/releases/tag/v2.2.0) to provide Jenkins Editor with groovy capabilities EGradle already had. So the editor plugin itself is pretty small and uses many features from egradle main plugin.
+https://github.com/de-jcup/egradle[EGradle] was refactored with https://github.com/de-jcup/egradle/releases/tag/v2.2.0[2.2.0] to provide Jenkins Editor with groovy capabilities EGradle already had. So the editor plugin itself is pretty small and uses many features from egradle main plugin.
 
 # Why is my scripted pipeline not visible in outline view?
 Please look at https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Outline#scripted-pipelines for details.
@@ -9,13 +15,19 @@ This wiki site sometimes contains feature descriptions and screenshots currently
 For release information please look at https://github.com/de-jcup/eclipse-jenkins-editor/releases
 
 # How can I open other files than `Jenkinsfile` with Jenkins Editor?
+== Open with `Open with ... Other`
 When you have for example a file called `JenkinsfileMerge` and you want to open this file by `Jenkins Editor` you just have to do following:
-![image](https://user-images.githubusercontent.com/11644753/36278377-f41c67de-1293-11e8-8991-7823c08559b0.png)
 
-![image](https://user-images.githubusercontent.com/11644753/36278559-7e8444b4-1294-11e8-9f95-591a56fbf895.png)
+image::https://user-images.githubusercontent.com/11644753/36278377-f41c67de-1293-11e8-8991-7823c08559b0.png[Open editor with...]
+
+After clicking on `Open with ... Other` following dialog appears:
+
+image::https://user-images.githubusercontent.com/11644753/36278559-7e8444b4-1294-11e8-9f95-591a56fbf895.png[Select editor for file]
 
 Just press OK and your file is opened with `Jenkins Editor` as wanted. If you like you can turn on the checkbox, so every file named `JenkinsfileMerge` will be opened in future with `Jenkins Editor` by default.
 
-Another way is to associate the filenames in preferences:
-![image](https://user-images.githubusercontent.com/11644753/36278689-da2ee72e-1294-11e8-885e-22996616be3f.png)
+== Or associate the filenames in preferences
+
+image::https://user-images.githubusercontent.com/11644753/36278689-da2ee72e-1294-11e8-885e-22996616be3f.png[Add file association in preferences]
+
 Just call `Add...` and do same as described before.
