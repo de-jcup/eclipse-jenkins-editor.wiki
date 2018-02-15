@@ -7,3 +7,13 @@ Please look at https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Outline#sc
 # I have the newest version but I do not have the feature described in wiki
 This wiki site sometimes contains feature descriptions and screenshots currently under development and available at next release - so please dont't be confused when your update-to-date installation does not have all features explained.
 For release information please look at https://github.com/de-jcup/eclipse-jenkins-editor/releases
+
+# How can I open other files than `Jenkinsfile` with Jenkins Editor?
+![image](https://user-images.githubusercontent.com/11644753/36278377-f41c67de-1293-11e8-8991-7823c08559b0.png)
+
+![image](https://user-images.githubusercontent.com/11644753/36278559-7e8444b4-1294-11e8-9f95-591a56fbf895.png)
+
+Just press OK and your file is opened with `Jenkins Editor` as wanted.
+
+Another way is to associate the filenames in preferences:
+![image](https://user-images.githubusercontent.com/11644753/36278689-da2ee72e-1294-11e8-885e-22996616be3f.png)
