@@ -25,3 +25,13 @@ When you use `HTTPS `and your Jenkins got only a self signed certificate you wil
 
 If this happens you can (from Version 1.1.0) now **disable certifcate check** inside preferences too.
 **But be careful with this option** - use it only when you have no other way to trust your own servers!
+
+## Howto use other version of jenkins CLI?
+Jenkins-Editor comes with an integrated `jenkins-cli.jar` (please look into https://github.com/de-jcup/eclipse-jenkins-editor/blob/master/jenkins-editor-plugin/lib/README.md[README.md] for version info). When you have issues with connections etc. you can use a dedicated version provided by your Jenkins server.
+
+As described at https://jenkins.io/doc/book/managing/cli/#downloading-the-client you can download the cli client
+directly from your running Jenkins Server. And this CLI version must always work... 
+
+Download your CLI at `\https://JENKINS_URL/jnlpJars/jenkins-cli.jar` und use it inside `Jenkins Editor Preferences` in text field labeled with `Path to jenkins-cli.jar (optional)` by using the `Browse...` button or entering the path directly.
+
+image::https://github.com/de-jcup/eclipse-jenkins-editor/raw/master/jenkins-editor-other/images/screenshot-jenkins-linter-preferences.png[Jenkins CLI Preferences for API-Token]
