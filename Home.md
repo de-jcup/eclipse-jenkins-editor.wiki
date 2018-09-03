@@ -13,12 +13,18 @@ https://marketplace.eclipse.org/content/jenkins-editor
 [![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=3536358 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client")
 
 ## Features
+- Code completion and tooltips for Jenkins DSL
+- Handling TODO tasks in multi- and single line comments (Jenkins editor got its own preference page)
 - Syntax highlighting (customizable) + default colors for dark theme
 - [Outline + Quick outline](https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Outlin) (CTRL + o)
 - Simple groovy syntax validation (local)
 - [Validate by Jenkins Linter](https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Validate-by-Jenkins-Linter) (remote)
 - Bracket switching (CTRL + p)
 - Block commenting (CTRL + 7)
+
+## Videos
+### Code completion and tooltips
+see https://www.youtube.com/watch?v=AijZBl-iaTQ
 
 ## Screen shots
 ### White Theme screen shots
