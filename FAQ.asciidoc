@@ -19,7 +19,21 @@ This wiki site sometimes contains feature descriptions and screenshots currently
 For release information please look at https://github.com/de-jcup/eclipse-jenkins-editor/releases
 
 # How can I open other files than `Jenkinsfile` with Jenkins Editor?
-== Open with `Open with ... Other`
+
+## Using *.jenkins or *.jenkinsfile as file extension
+With Version 1.5.0 JenkinsEditor is associated to filenames like
+
+* `"Jenkinsfile"`
+* `"*.jenkins"`
+* `"*.jenkinsfile"`
+
+So simplest way is to rename your `"SpecialJenkinsfile"` to `"Special.jenkinsfile"` or `"special.jenkins"` and you are done. Eclipse will open those files automatically with `Jenkins Editor` and you got full `TODO` support.
+
+== When not using *.jenkins or *.jenkinsfile as file extension
+You are still able to open the files inside `Jenkins editor` explained by next steps, but... you will loose TODO support
+there and you to configure this behaviour for each new workspace again!
+
+### Open with `Open with ... Other`
 When you have for example a file called `JenkinsfileMerge` and you want to open this file by `Jenkins Editor` you just have to do following:
 
 image::https://user-images.githubusercontent.com/11644753/36278377-f41c67de-1293-11e8-8991-7823c08559b0.png[Open editor with...]
@@ -30,7 +44,7 @@ image::https://user-images.githubusercontent.com/11644753/36278559-7e8444b4-1294
 
 Just press OK and your file is opened with `Jenkins Editor` as wanted. If you like you can turn on the checkbox, so every file named `JenkinsfileMerge` will be opened in future with `Jenkins Editor` by default.
 
-== Or associate the filenames in preferences
+### Or associate the filenames in preferences
 
 image::https://user-images.githubusercontent.com/11644753/36278689-da2ee72e-1294-11e8-885e-22996616be3f.png[Add file association in preferences]
 
