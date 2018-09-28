@@ -4,7 +4,7 @@
 
 toc::[]
 # I am having problems to connect to my Jenkins server
-TIP: First of all check your Jenkins can be reached without a proxy. Proxy settings are currently not supported. See https://github.com/de-jcup/eclipse-jenkins-editor/issues/18[Issue 18] for details
+TIP: First of all check your Jenkins can be reached without a proxy. If you need a proxy look at https://github.com/de-jcup/eclipse-jenkins-editor/issues/18[Issue 18] for details how to enable and use it.
 
 Maybe your Jenkins server is not compatible with embedded jenkins-cli.jar. If so please look at https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Jenkins-CLI#howto-use-other-version-of-jenkins-cli[Howto use other version of jenkins-cli]. There is described how you can use a custom `jenkins-cli.jar`
 
