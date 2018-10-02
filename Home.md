@@ -14,7 +14,7 @@ https://marketplace.eclipse.org/content/jenkins-editor
 
 ## Features
 - Code completion and tooltips for [Jenkins Declarative Pipeline](https://jenkins.io/doc/book/pipeline/syntax/#declarative-pipeline)
-- Handling TODO tasks in multi- and single line comments (Jenkins editor got its own preference page)
+- Handling [TODO Tasks](https://github.com/de-jcup/eclipse-jenkins-editor/wiki/TODO-Tasks) in multi- and single line comments
 - Syntax highlighting (customizable) + default colors for dark theme
 - [Outline + Quick outline](https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Outlin) (CTRL + o)
 - Simple groovy syntax validation (local)
