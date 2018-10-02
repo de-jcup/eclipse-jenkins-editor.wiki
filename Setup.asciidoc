@@ -5,6 +5,12 @@
 toc::[]
 
 # Jenkins CLI setup
+## How can I setup my Jenkins Server URL
+Go to the preference page of `Jenkins Editor` and define `Jenkins URL (optional)`. 
+
+The field should be filled with `protocol://hostname:port` - e.g. `\https://mytrustful.jenkins.dev.intranet:8080`
+When you leave the field empty the `default value` will be used. When you have defined `JENKINS_URL` env entry this will be the default value otherwise `\http://localhost:8080` will be used _(as described below the field in next picture from preference screenshot)_
+
 ## How can I setup my credentials?
 Currently the editor does support only `anonymous `or login by `username + apiToken`.
 ### API-Token
