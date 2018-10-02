@@ -3,7 +3,7 @@
 ![Jenkins Editor Logo](https://github.com/de-jcup/eclipse-jenkins-editor/raw/master/jenkins-editor-plugin/html/images/jenkins-editor-logo.png)
 
 ## In a nutshell
-It is a eclipse plugin to edit jenkins files named as `Jenkinsfile` to handle jenkins pipeline builds.  
+It is a eclipse plugin to edit jenkins files named as `Jenkinsfile`, `*.jenkinsfile` or `*.jenkins` to handle jenkins pipeline builds.  
 (_See https://jenkins.io/doc/book/pipeline/ for more information about pipeline syntax etc._)
 
 ## Installation by eclipse marketplace
@@ -13,7 +13,7 @@ https://marketplace.eclipse.org/content/jenkins-editor
 [![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=3536358 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client")
 
 ## Features
-- Code completion and tooltips for Jenkins DSL
+- Code completion and tooltips for [Jenkins Declarative Pipeline](https://jenkins.io/doc/book/pipeline/syntax/#declarative-pipeline)
 - Handling TODO tasks in multi- and single line comments (Jenkins editor got its own preference page)
 - Syntax highlighting (customizable) + default colors for dark theme
 - [Outline + Quick outline](https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Outlin) (CTRL + o)
@@ -23,8 +23,8 @@ https://marketplace.eclipse.org/content/jenkins-editor
 - Block commenting (CTRL + 7)
 
 ## Videos
-### Code completion and tooltips
-see https://www.youtube.com/watch?v=AijZBl-iaTQ
+There exists a [YouTube Playlist](https://www.youtube.com/playlist?list=PLaBYAz_I_8tEzPHW9fC69uqtnHPK6eiOz)
+were you can find some videos about jenkins editor usage.
 
 ## Screen shots
 ### White Theme screen shots
