@@ -43,6 +43,6 @@ Download your CLI at `\https://JENKINS_URL/jnlpJars/jenkins-cli.jar` und use it 
 image::https://github.com/de-jcup/eclipse-jenkins-editor/raw/master/jenkins-editor-other/images/screenshot-jenkins-linter-preferences.png[Jenkins CLI Preferences for API-Token]
 
 ## Howto connect to a jenkins behind proxy?
-Just open preferences and enable the usage of eclipse proxy settings, so it eclipse proxy preferences are reused for jenkins editor as well.
+Just open preferences and enable the usage of eclipse proxy settings, so it eclipse proxy preferences are reused for jenkins editor as well. Some more details can be found in  https://github.com/de-jcup/eclipse-jenkins-editor/issues/18[Issue 18].
 
 image::https://user-images.githubusercontent.com/11644753/46343329-b1050100-c63d-11e8-8a61-21b89a8cfc4b.png[preference page showing proxy settings]
