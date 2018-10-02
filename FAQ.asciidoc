@@ -4,7 +4,7 @@
 
 toc::[]
 # How can I use my Jenkins server
-Please look into https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Setup[Setup] for details.
+Please look into https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Setup[Setup] and https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Validate-by-Jenkins-Linter[Validate by Jenkins-Linter] for details.
 
 # I am having problems to connect to my Jenkins server
 TIP: First of all check your Jenkins can be reached without a proxy. If you need a proxy look at https://github.com/de-jcup/eclipse-jenkins-editor/issues/18[Issue 18] for details how to enable and use it.
