@@ -56,3 +56,6 @@ Just press OK and your file is opened with `Jenkins Editor` as wanted. If you li
 image::https://user-images.githubusercontent.com/11644753/36278689-da2ee72e-1294-11e8-885e-22996616be3f.png[Add file association in preferences]
 
 Just call `Add...` and do same as described before.
+
+# How can I install offline ?
+Please look into issue https://github.com/de-jcup/eclipse-jenkins-editor/issues/54[54] for details how to solve this.
