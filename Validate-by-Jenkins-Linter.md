@@ -1,4 +1,4 @@
-After you have [Setup your Jenkins-CLI preferences](https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Setup#jenkins-cli-setup) a `"Validate by Jenkins Linter"` can be triggered inside context menu of editor as shown in next picture:
+After you have [Setup your Jenkins-CLI preferences](https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Setup#jenkins-cli-setup) a `"Validate by Jenkins Linter"` can be triggered from toolbar or inside context menu of editor as shown in next picture:
 
 ![Validate by Jenkins Linter from editor context menu](https://github.com/de-jcup/eclipse-jenkins-editor/raw/master/jenkins-editor-other/images/screenshot-jenkins-linter-context-menu.png)
 
