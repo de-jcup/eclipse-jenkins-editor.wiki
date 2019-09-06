@@ -19,6 +19,7 @@ https://marketplace.eclipse.org/content/jenkins-editor
 - [Outline + Quick outline](https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Outlin) (CTRL + o)
 - Simple groovy syntax validation (local)
 - [Validate by Jenkins Linter](https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Validate-by-Jenkins-Linter) (remote)
+- [Replay pipeline directly inside IDE](https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Replay-pipeline)
 - Bracket switching (CTRL + p)
 - Block commenting (CTRL + 7)
 
