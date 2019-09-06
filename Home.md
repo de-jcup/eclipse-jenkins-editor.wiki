@@ -20,6 +20,7 @@ https://marketplace.eclipse.org/content/jenkins-editor
 - Simple groovy syntax validation (local)
 - [Validate by Jenkins Linter](https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Validate-by-Jenkins-Linter) (remote)
 - [Replay pipeline directly inside IDE](https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Replay-pipeline)
+[Fetch last console output (syntax highlighted)](https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Fetch-last-console-output)
 - Bracket switching (CTRL + p)
 - Block commenting (CTRL + 7)
 
