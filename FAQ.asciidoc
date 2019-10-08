@@ -12,6 +12,18 @@ endif::[]
 :toclevels: 9
 
 toc::[]
+# Why is auto completion only supported for declarative scripting DSL and existing words
+Jenkins editor does only provide https://jenkins.io/doc/book/pipeline/syntax/#declarative-pipeline[Declarative pipeline DSL]. The auto completion is here pretty simple and easy to support.
+
+Providing full/better auto completion for groovy language is currently not planned, because too much time effort - sorry.
+
+[TIP]
+====
+When you want to write much scripting inside your jenkins files, you could divide your jenkinsfile and your groovy scripts into different files. 
+
+Then include your groovy script as a groovy library in your jenkins setup. So you can use groovy editor for your script parts and jenkins editor for your plain jenkinsfile.
+====
+
 # How can I use my Jenkins server
 Please look into https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Setup[Setup] and https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Validate-by-Jenkins-Linter[Validate by Jenkins-Linter] for details.
 
