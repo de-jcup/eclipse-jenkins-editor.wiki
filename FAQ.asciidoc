@@ -1,3 +1,12 @@
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
+
 :toc: macro
 :toc-title:
 :toclevels: 9
@@ -14,6 +23,7 @@ for details how to enable and use it.
 Maybe your Jenkins server is not compatible with embedded jenkins-cli.jar. If so please look at https://github.com/de-jcup/eclipse-jenkins-editor/wiki/Setup#howto-use-other-version-of-jenkins-cli[Howto use other version of jenkins-cli]. There is described how you can use a custom `jenkins-cli.jar`
 
 # Why is a there a dependency to egradle ?
+NOTE: There is no longer a dependency to EGradle plugin, because dependencies are now embedded by jenkins editor plugin. 
 https://github.com/de-jcup/egradle[EGradle] was refactored with https://github.com/de-jcup/egradle/releases/tag/v2.2.0[2.2.0] to provide Jenkins Editor with groovy capabilities EGradle already had. So the editor plugin itself is pretty small and uses many features from egradle main plugin.
 
 # Why is my scripted pipeline not visible in outline view?
