@@ -83,3 +83,8 @@ Just call `Add...` and do same as described before.
 
 # How can I install offline ?
 Please look into issue https://github.com/de-jcup/eclipse-jenkins-editor/issues/54[54] for details how to solve this.
+
+# I am not able to install plugin by marketplace 
+## Unable to read repository at https://dl.bintray.com/de-jcup...
+Please look at the exact error message. If you find something with "TLS" or "certificate" etc. it's about an unaccepted TLS certificate. Because bintray is a very wellknown provider (e.g. it provides JCenter) normally it's no server fault but often a JRE/JDK issue - please update your Java Version or use a Java Version with internal trust store of current certificates. E.g. AdoptOpenJDK or in future  https://projects.eclipse.org/projects/adoptium[Adoptium] provide JDK/JRE with updated trust stores.
+
