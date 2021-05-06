@@ -16,14 +16,14 @@ sudo docker run -p 8080:8080 -p 50000:50000 -v jenkins_home:/var/jenkins_home je
 - After docker image has been started I opened https:/${hostIp}:8080 on my windows machine
  and finished the installation of jenkins with suggested  plugins and create user `testuser`.
 
-- Then I created a http://${hostIp}:8080/user/testuser/conifgure a new API token for my user , remembered it, and saved the page
+- Then create at http://${hostIp}:8080/user/testuser/conifgure a new API token for my user , remember it, and saved the page
 
 #### Configuration
-Than I configured at my windows machine inside the preferences
+Than configure at windows machine inside the preferences
 ![image](https://user-images.githubusercontent.com/11644753/117328029-85042900-ae93-11eb-83d4-40a836cb47c8.png)
 
-- press the button "credentials", typed "testuser" and entered the remembered token
-- press "Test connection" button - worked
+- press the button "credentials", type "testuser" and enter the remembered token
+- press "Test connection" button - must work
 - press now "Apply and Close" button
 
 #### Test linter mechanism
