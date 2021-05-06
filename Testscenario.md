@@ -27,6 +27,6 @@ Than I configured at my windows machine inside the preferences
 - press now "Apply and Close" button
 
 #### Test linter mechanism
-- create a new file called it `test.jenkins`,open it with Jenkins Editor and entered some pipeline code there 
+- create a new file called it `test.jenkins`,open it with Jenkins Editor and enter some pipeline code there 
 - At last check press the Linter button at the main toolbar and check for resulting message from Jenkins
 
