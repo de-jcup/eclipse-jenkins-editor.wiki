@@ -18,13 +18,15 @@ sudo docker run -p 8080:8080 -p 50000:50000 -v jenkins_home:/var/jenkins_home je
 
 - Then I created a http://${hostIp}:8080/user/testuser/conifgure a new API token for my user , remembered it, and saved the page
 
+#### Configuration
 Than I configured at my windows machine inside the preferences
 ![image](https://user-images.githubusercontent.com/11644753/117328029-85042900-ae93-11eb-83d4-40a836cb47c8.png)
 
+- press the button "credentials", typed "testuser" and entered the remembered token
+- press "Test connection" button - worked
+- press now "Apply and Close" button
 
-- I pressed the button "credentials", typed "testuser" and entered the remembered token
-- I pressed "Test connection" button - worked
-- I pressed "Apply and Close" button
-- I created a new file called it `test.jenkins`,opened it and  entered some pipeline code there 
-- I pressed the Linter button at the main toolbar and got a resulting message from Jenkins
+#### Test linter mechanism
+- create a new file called it `test.jenkins`,open it with Jenkins Editor and entered some pipeline code there 
+- At last check press the Linter button at the main toolbar and check for resulting message from Jenkins
 
